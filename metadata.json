@@ -1,0 +1,6 @@
+{
+  "name": "ScopeBench",
+  "description": "Tomlov DM601/DM602 repair bench suite: USB Host diagnostics, live viewer with HUD overlays, setup wizard, compatibility matrix, optical calculators, and local annotated inspection logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

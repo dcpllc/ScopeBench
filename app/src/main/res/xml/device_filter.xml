@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- UVC Video Class (0x0E = 14) -->
+    <usb-device class="14" />
+    <!-- USB Miscellaneous / IAD Composite Class (0xEF = 239, subclass 2, protocol 1) used by many UVC scopes & capture cards -->
+    <usb-device class="239" subclass="2" protocol="1" />
+    <!-- Mass Storage Class (0x08 = 8) so ScopeBench can detect a Tomlov stuck in Mass Storage mode and alert the user -->
+    <usb-device class="8" />
+</resources>

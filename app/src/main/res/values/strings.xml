@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">ScopeBench</string>
+    <string name="app_tagline">DM601 / DM602 Repair Suite</string>
+
+    <!-- Navigation -->
+    <string name="nav_bench">Bench</string>
+    <string name="nav_viewer">Viewer</string>
+    <string name="nav_guide">Guide</string>
+    <string name="nav_logs">Logs</string>
+
+    <!-- Bench Home -->
+    <string name="bench_hero_title">Tomlov Bench Control</string>
+    <string name="bench_hero_subtitle">DM601 · DM602 · Pro · Flex</string>
+    <string name="bench_scan_usb">Scan USB</string>
+    <string name="bench_otg_settings">OTG Settings</string>
+    <string name="bench_open_viewer">Open Viewer</string>
+    <string name="bench_setup_wizard">Setup Wizard</string>
+    <string name="bench_compat_lookup">Compatibility</string>
+    <string name="bench_new_log">New Log</string>
+
+    <!-- Viewer -->
+    <string name="viewer_camera_permission_title">Camera Permission Required</string>
+    <string name="viewer_camera_permission_body">Since Android 10, opening either an internal macro lens or a USB UVC microscope feed requires Camera permission in addition to USB Host access.</string>
+    <string name="viewer_grant_permission">Grant Camera Access</string>
+    <string name="viewer_import_photo">Import Photo</string>
+    <string name="viewer_open_settings">App Settings</string>
+    <string name="viewer_usb_inspector">USB Inspector</string>
+
+    <!-- Guide -->
+    <string name="guide_tab_compat">Compat</string>
+    <string name="guide_tab_setup">Setup</string>
+    <string name="guide_tab_calcs">Calcs</string>
+
+    <!-- Logs -->
+    <string name="logs_empty_title">No Inspection Logs Yet</string>
+    <string name="logs_empty_body">Capture a board photo from the Viewer or create a repair ticket to document corrosion, torn pads, and jumper wires locally.</string>
+    <string name="logs_create_first">Create First Log</string>
+    <string name="logs_export_report">Export Report</string>
+</resources>
